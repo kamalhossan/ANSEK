@@ -1,0 +1,300 @@
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-Black.woff2') format('woff2'),
+        url('Matter-Black.woff') format('woff'),
+        url('Matter-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-Bold.woff2') format('woff2'),
+        url('Matter-Bold.woff') format('woff'),
+        url('Matter-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-Black.woff2') format('woff2'),
+        url('Matter-TRIAL-Black.woff') format('woff'),
+        url('Matter-TRIAL-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-BlackItalic.woff2') format('woff2'),
+        url('Matter-TRIAL-BlackItalic.woff') format('woff'),
+        url('Matter-TRIAL-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-BlackItalic.woff2') format('woff2'),
+        url('Matter-BlackItalic.woff') format('woff'),
+        url('Matter-BlackItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-Bold.woff2') format('woff2'),
+        url('Matter-TRIAL-Bold.woff') format('woff'),
+        url('Matter-TRIAL-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-BoldItalic.woff2') format('woff2'),
+        url('Matter-BoldItalic.woff') format('woff'),
+        url('Matter-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-BoldItalic.woff2') format('woff2'),
+        url('Matter-TRIAL-BoldItalic.woff') format('woff'),
+        url('Matter-TRIAL-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-HeavyItalic.woff2') format('woff2'),
+        url('Matter-HeavyItalic.woff') format('woff'),
+        url('Matter-HeavyItalic.ttf') format('truetype');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-Heavy.woff2') format('woff2'),
+        url('Matter-Heavy.woff') format('woff'),
+        url('Matter-Heavy.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-Light.woff2') format('woff2'),
+        url('Matter-Light.woff') format('woff'),
+        url('Matter-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-Light.woff2') format('woff2'),
+        url('Matter-TRIAL-Light.woff') format('woff'),
+        url('Matter-TRIAL-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-LightItalic.woff2') format('woff2'),
+        url('Matter-LightItalic.woff') format('woff'),
+        url('Matter-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-MediumItalic.woff2') format('woff2'),
+        url('Matter-MediumItalic.woff') format('woff'),
+        url('Matter-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-Medium.woff2') format('woff2'),
+        url('Matter-Medium.woff') format('woff'),
+        url('Matter-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-LightItalic.woff2') format('woff2'),
+        url('Matter-TRIAL-LightItalic.woff') format('woff'),
+        url('Matter-TRIAL-LightItalic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-Medium.woff2') format('woff2'),
+        url('Matter-TRIAL-Medium.woff') format('woff'),
+        url('Matter-TRIAL-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-SemiBold.woff2') format('woff2'),
+        url('Matter-TRIAL-SemiBold.woff') format('woff'),
+        url('Matter-TRIAL-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-Regular.woff2') format('woff2'),
+        url('Matter-Regular.woff') format('woff'),
+        url('Matter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-MediumItalic.woff2') format('woff2'),
+        url('Matter-TRIAL-MediumItalic.woff') format('woff'),
+        url('Matter-TRIAL-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-RegularItalic.woff2') format('woff2'),
+        url('Matter-TRIAL-RegularItalic.woff') format('woff'),
+        url('Matter-TRIAL-RegularItalic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-RegularItalic.woff2') format('woff2'),
+        url('Matter-RegularItalic.woff') format('woff'),
+        url('Matter-RegularItalic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-SemiBold.woff2') format('woff2'),
+        url('Matter-SemiBold.woff') format('woff'),
+        url('Matter-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-Regular.woff2') format('woff2'),
+        url('Matter-TRIAL-Regular.woff') format('woff'),
+        url('Matter-TRIAL-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-SemiBoldItalic.woff2') format('woff2'),
+        url('Matter-SemiBoldItalic.woff') format('woff'),
+        url('Matter-SemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-Thin.woff2') format('woff2'),
+        url('Matter-TRIAL-Thin.woff') format('woff'),
+        url('Matter-TRIAL-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-Thin.woff2') format('woff2'),
+        url('Matter-Thin.woff') format('woff'),
+        url('Matter-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-ThinItalic.woff2') format('woff2'),
+        url('Matter-ThinItalic.woff') format('woff'),
+        url('Matter-ThinItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-ThinItalic.woff2') format('woff2'),
+        url('Matter-TRIAL-ThinItalic.woff') format('woff'),
+        url('Matter-TRIAL-ThinItalic.ttf') format('truetype');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Matter-TRIAL';
+    src: url('Matter-TRIAL-SemiBoldItalic.woff2') format('woff2'),
+        url('Matter-TRIAL-SemiBoldItalic.woff') format('woff'),
+        url('Matter-TRIAL-SemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
